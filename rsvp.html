@@ -12,15 +12,21 @@
 <h2>RSVP</h2>
 
 <form action="/action_page.php">
+    <div class="row"> 
+      <div class="column">
   <label style="font-family: 'Sofia', Georgia, serif; font-weight: bold;" for="fname">First name:</label><br>
   <input type="text" id="fname"><br><br>
+  </div>
+    <div class="column">
   <label style="font-family: 'Sofia', Georgia, serif; font-weight: bold;" for="lname">Last name:</label><br>
   <input type="text" id="lname"><br><br>
+  </div>
+  </div>
   <label style="font-family: 'Sofia', Georgia, serif; font-weight: bold;" for="email">Email:</label><br>
   <input type="text" id="email"><br><br>
+  
+  <div>
   <p>Will you attend?</p>
-
-<div>
   <input type="radio" id="html" name="attendance" value="HTML">
   <label style="font-family: 'Sofia', Georgia, serif; font-weight: bold;"for="html">Will attend</label><br>
   <input type="radio" id="css" name="attendance" value="CSS">
@@ -34,6 +40,17 @@
 </div>
   
   <input type="submit" value="Submit">
+  <input type="button" value="Go Back" onclick="window.history.back()">
+  <?php
+  $fname = htmlspecialchars($_POST["fname"] ?? "");
+  $lname = htmlspecialchars($_POST["lname"] ?? "");
+  $email = htmlspecialchars($_POST["email"] ?? "");
+  $attendance = htmlspecialchars($_POST["attendance"] ?? "");
+  $info = htmlspecialchars($_POST["info"] ?? "");
+  if  ($fname && $lname) {
+    $entry
+  }
+</div>
 </form> 
 </body>
 </html>
