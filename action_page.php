@@ -1,5 +1,7 @@
 <html>
 <body>
+    name="fname"
+    name="lname"
   
 
 Welcome <?php echo $_POST["fname"]; ?> <?php echo $_POST["lname"]; ?><br>
