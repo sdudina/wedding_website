@@ -61,11 +61,11 @@ nav ul li a {
   padding: 8px 16px;
   border-radius: 6px;
   font-weight: bold;
-
+}
   nav ul li a:hover {
     background-color:#222222;
     color:#FBF6EC;
-  }}
+  }
   
 article {
   grid-area: content;
@@ -97,9 +97,9 @@ h2 {
   text-align: center;
   color: #C85A32;
 }
-input  { font-family: "Fraunces", Georgia, serif; }
-label { font-family: "Fraunces", Georgia, serif; }
-form {margin: 0 auto; max-width: 400px; padding: 20px;}
+input  { font-family: "Yellowtail", Georgia, serif; }
+label { font-family: "Fraunces", Georgia, serif; font-weight: bold; }
+form {margin: 0 auto; max-width: 600px; padding: 20px;}
 input[type="submit"] {
   display: inline-block;
   background-color: #FBF6EC;
@@ -109,5 +109,19 @@ input[type="submit"] {
   border-radius: 6px;
   font-weight: bold;
   font-family: "Fraunces", Georgia, sans-serif;
+  border: 2px solid #222222;
   
 }
+.textarea {
+  width: 100%;
+  height: 150px;
+  padding: 12px 20px;
+  box-sizing: border-box;
+  border: 2px solid #222222;
+  border-radius: 4px;
+  background-color: #FBF6EC;
+  font-family: "Fraunces", Georgia, sans-serif;
+  resize: none;
+}
+.columm{flex: 1}
+.row{display: flex; flex-wrap: wrap; margin-bottom: 20xp; gap: 30xp}

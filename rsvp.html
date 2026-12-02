@@ -12,22 +12,28 @@
 <h2>RSVP</h2>
 
 <form action="/action_page.php">
-  <label for="fname">First name:</label><br>
+  <label style="font-family: 'Sofia', Georgia, serif; font-weight: bold;" for="fname">First name:</label><br>
   <input type="text" id="fname"><br><br>
-  <label for="lname">Last name:</label><br>
+  <label style="font-family: 'Sofia', Georgia, serif; font-weight: bold;" for="lname">Last name:</label><br>
   <input type="text" id="lname"><br><br>
-  <label for="email">Email:</label><br>
+  <label style="font-family: 'Sofia', Georgia, serif; font-weight: bold;" for="email">Email:</label><br>
   <input type="text" id="email"><br><br>
   <p>Will you attend?</p>
 
-
+<div>
   <input type="radio" id="html" name="attendance" value="HTML">
-  <label for="html">Will attend</label><br>
+  <label style="font-family: 'Sofia', Georgia, serif; font-weight: bold;"for="html">Will attend</label><br>
   <input type="radio" id="css" name="attendance" value="CSS">
-  <label for="css">Will not attend</label><br>
+  <label style="font-family: 'Sofia', Georgia, serif; font-weight: bold;" for="css">Will not attend</label><br>
   <input type="radio" id="javascript" name="attendance" value="JavaScript">
-  <label for="javascript">Not sure yet</label>
-
+  <label style="font-family: 'Sofia', Georgia, serif; font-weight: bold;" for="javascript">Not sure yet</label>
+</div>
+<div>
+  <label style="font-family: 'Sofia', Georgia, serif; font-weight: bold;" for="info">Anything you would like us to know?:</label><br>
+  <textarea id="info" name="info" rows="5" cols="25"></textarea>
+</div>
   
   <input type="submit" value="Submit">
 </form> 
+</body>
+</html>
