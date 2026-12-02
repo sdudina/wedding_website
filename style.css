@@ -1,6 +1,6 @@
 
 * {box-sizing: border-box;}
-body {font-family: Arial, Helvetica, sans-serif;}
+body {font-family: "Fraunces", Helvetica, sans-serif;background-color: #FBF6EC;}
 .center {
     text-align: center;
   margin-top: 200px;
@@ -51,7 +51,7 @@ nav ul {
 }
 nav ul li {
     display: inline-block;
-  margin-right: 15px;;
+  margin-right: 15px;
 }
 nav ul li a {
   display: inline-block;
@@ -61,6 +61,7 @@ nav ul li a {
   padding: 8px 16px;
   border-radius: 6px;
   font-weight: bold;
+
   nav ul li a:hover {
     background-color:#222222;
     color:#FBF6EC;
@@ -74,11 +75,12 @@ article {
 	  padding: 0;
       display: flex;
       justify-content: center;
+
       font-size: 20px;
 }
 article h2 {
   font-family: "Plus Jakarta Sans", Georgia, sans-serif;
-  font-size: 10px;
+  
 }
 @media (max-width: 600px) {
   .container {
@@ -88,4 +90,24 @@ article h2 {
     "content content"    
     "footer footer";
     }
+}
+h2 { 
+  font-family: "Plus Jakarta Sans", Georgia, sans-serif;
+  font-size: 30px;
+  text-align: center;
+  color: #C85A32;
+}
+input  { font-family: "Fraunces", Georgia, serif; }
+label { font-family: "Fraunces", Georgia, serif; }
+form {margin: 0 auto; max-width: 400px; padding: 20px;}
+input[type="submit"] {
+  display: inline-block;
+  background-color: #FBF6EC;
+  color: #222222;
+  text-decoration: none;
+  padding: 7px 10px;
+  border-radius: 6px;
+  font-weight: bold;
+  font-family: "Fraunces", Georgia, sans-serif;
+  
 }
